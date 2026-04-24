@@ -18,7 +18,6 @@ writing it end-to-end without library abstractions.
 | `diffusion.py` | Toy diffusion UNet on MNIST. Linear beta schedule (T=1000), time embeddings added at the bottleneck, skip connections between down/up paths, BatchNorm throughout. |
 | `bandits.py` | 10-armed Bernoulli bandit with epsilon-greedy and incremental sample-mean updates. |
 | `gridworld.py` | 5x5 gridworld with Actor-Critic. Policy MLP + value critic, GAE-style advantages (returns − V), entropy bonus. |
-| `conv_calc.py` | Helper for computing output sizes of `Conv2d`, `ConvTranspose2d`, and `MaxPool2d` layer chains. Used while designing the diffusion UNet. |
 | `shakespeare.txt` | Tiny Shakespeare corpus, used by `gpt.py` and `moda.py`. |
 
 ## Running
